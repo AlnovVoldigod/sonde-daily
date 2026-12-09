@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>SONDE — Daily 5×5 Probe Box</title>
+  </head>
+  <body
+    style="touch-action: pan-y"
+    class="h-full min-h-full w-full overflow-hidden sonde-sky-bg text-[#0F172A] select-none"
+  >
+    <!-- Soft geometric lab/sonar background silhouettes -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-0 overflow-hidden"
+    >
+      <div
+        class="sonde-bg-float-a absolute -top-10 -left-10 w-44 h-44 rounded-full border-[14px] border-[#93B4F5]/15 blur-[2px]"
+      ></div>
+      <div
+        class="sonde-bg-float-b absolute top-14 -right-8 w-28 h-28 rounded-3xl bg-[#93B4F5]/15 rotate-12 blur-[2px]"
+      ></div>
+      <div
+        class="sonde-bg-float-c absolute -bottom-12 left-8 w-36 h-36 rounded-full bg-[#93B4F5]/12 blur-[3px]"
+      ></div>
+      <div
+        class="sonde-bg-float-a absolute bottom-10 -right-10 w-40 h-40 rounded-full border-[12px] border-[#93B4F5]/14 blur-[2px]"
+      ></div>
+    </div>
+
+    <main
+      class="relative z-10 h-full min-h-full w-full flex flex-col items-center justify-center px-3 py-2"
+    >
+      <div
+        class="w-full max-w-[364px] rounded-3xl border border-slate-200/90 bg-white/95 backdrop-blur px-4 py-3.5 shadow-lg flex flex-col items-center text-center gap-2.5"
+      >
+        <!-- Top Brand Row -->
+        <div class="flex items-center justify-between w-full gap-2">
+          <div class="flex flex-col items-start leading-tight">
+            <h1
+              class="text-xl font-black tracking-[0.14em] text-[#1E3A66] leading-none"
+            >
+              SONDE
+            </h1>
+            <span
+              id="splash-date"
+              class="hidden text-[10px] font-mono font-semibold text-slate-500 mt-0.5 tabular-nums"
+            ></span>
+          </div>
+          <span
+            id="splash-tag"
+            class="text-[11px] font-bold text-[#1E40AF] bg-sky-100/90 border border-sky-200/90 px-2.5 py-1 rounded-full whitespace-nowrap tabular-nums"
+          >
+            5×5 Daily Box
+          </span>
+        </div>
+
+        <!-- Miniaturized Bright Tactile 5x5 Mystery Vault & ~2.5s CSS/SVG Probe Loop -->
+        <svg
+          viewBox="0 0 228 228"
+          class="w-[174px] h-[174px] block shrink-0"
+          role="img"
+          aria-label="Animated demo of bright probes entering a deep blue 5 by 5 vault, exiting with badge A7, and getting absorbed with an X"
+        >
+          <!-- 20 Miniature White 3D Edge Port Buttons -->
+          <!-- Top ports (inward down) -->
+          <g>
+            <rect x="52.25" y="14" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="52.25" y="11.5" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M59.75 20.5l3 3 3-3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="77.75" y="14" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="77.75" y="11.5" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M85.25 20.5l3 3 3-3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="103.25" y="14" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="103.25" y="11.5" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M110.75 20.5l3 3 3-3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="128.75" y="14" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="128.75" y="11.5" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M136.25 20.5l3 3 3-3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="154.25" y="14" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="154.25" y="11.5" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M161.75 20.5l3 3 3-3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+
+          <!-- Bottom ports (inward up) -->
+          <g>
+            <rect x="52.25" y="196.5" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="52.25" y="194" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M59.75 206l3-3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="77.75" y="196.5" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="77.75" y="194" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M85.25 206l3-3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="103.25" y="196.5" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="103.25" y="194" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M110.75 206l3-3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="128.75" y="196.5" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="128.75" y="194" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M136.25 206l3-3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="154.25" y="196.5" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="154.25" y="194" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M161.75 206l3-3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+
+          <!-- Left ports (inward right) -->
+          <g>
+            <rect x="11.5" y="53.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="11.5" y="51.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M20.5 58.75l3 3-3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="11.5" y="79.25" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="11.5" y="76.75" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M20.5 84.25l3 3-3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="11.5" y="104.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="11.5" y="102.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M20.5 109.75l3 3-3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="11.5" y="130.25" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="11.5" y="127.75" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M20.5 135.25l3 3-3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="11.5" y="155.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="11.5" y="153.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M20.5 160.75l3 3-3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+
+          <!-- Right ports (inward left) -->
+          <g>
+            <rect x="195.5" y="53.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="195.5" y="51.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M207.5 58.75l-3 3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="195.5" y="79.25" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="195.5" y="76.75" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M207.5 84.25l-3 3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="195.5" y="104.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="195.5" y="102.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M207.5 109.75l-3 3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="195.5" y="130.25" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="195.5" y="127.75" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M207.5 135.25l-3 3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+            <rect x="195.5" y="155.75" width="21" height="21" rx="6" fill="#CBD5E1" />
+            <rect x="195.5" y="153.25" width="21" height="21" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4" />
+            <path d="M207.5 160.75l-3 3 3 3" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+
+          <!-- Deep-Indigo 3D Recessed 5x5 Mystery Vault -->
+          <rect x="43" y="46.5" width="142" height="141" rx="15" fill="#1E3B68" />
+          <rect
+            x="43"
+            y="43"
+            width="142"
+            height="140"
+            rx="14"
+            fill="#2B5288"
+            stroke="#1E3B68"
+            stroke-width="2"
+          />
+
+          <!-- 25 Recessed Sockets -->
+          <g fill="#1F3E6B" stroke="#3B66A3" stroke-opacity="0.45" stroke-width="1">
+            <rect x="52" y="51" width="21.5" height="21.5" rx="4.5" />
+            <rect x="77.5" y="51" width="21.5" height="21.5" rx="4.5" />
+            <rect x="103" y="51" width="21.5" height="21.5" rx="4.5" />
+            <rect x="128.5" y="51" width="21.5" height="21.5" rx="4.5" />
+            <rect x="154" y="51" width="21.5" height="21.5" rx="4.5" />
+
+            <rect x="52" y="76.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="77.5" y="76.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="103" y="76.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="128.5" y="76.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="154" y="76.5" width="21.5" height="21.5" rx="4.5" />
+
+            <rect x="52" y="102" width="21.5" height="21.5" rx="4.5" />
+            <rect x="77.5" y="102" width="21.5" height="21.5" rx="4.5" />
+            <rect x="103" y="102" width="21.5" height="21.5" rx="4.5" />
+            <rect x="128.5" y="102" width="21.5" height="21.5" rx="4.5" />
+            <rect x="154" y="102" width="21.5" height="21.5" rx="4.5" />
+
+            <rect x="52" y="127.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="77.5" y="127.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="103" y="127.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="128.5" y="127.5" width="21.5" height="21.5" rx="4.5" />
+            <rect x="154" y="127.5" width="21.5" height="21.5" rx="4.5" />
+
+            <rect x="52" y="153" width="21.5" height="21.5" rx="4.5" />
+            <rect x="77.5" y="153" width="21.5" height="21.5" rx="4.5" />
+            <rect x="103" y="153" width="21.5" height="21.5" rx="4.5" />
+            <rect x="128.5" y="153" width="21.5" height="21.5" rx="4.5" />
+            <rect x="154" y="153" width="21.5" height="21.5" rx="4.5" />
+          </g>
+
+          <!-- Soft sonar ripple inside vault during ToF -->
+          <g class="sonde-anim-p1-ripple">
+            <circle
+              cx="114"
+              cy="113"
+              r="34"
+              fill="none"
+              stroke="#7DD3FC"
+              stroke-width="3"
+            />
+            <circle
+              cx="114"
+              cy="113"
+              r="20"
+              fill="#38BDF8"
+              fill-opacity="0.22"
+            />
+          </g>
+
+          <!-- Pulse 1 Enter: Top port col 1 shoots amber pulse into vault -->
+          <g class="sonde-anim-p1-enter">
+            <line
+              x1="88.25"
+              y1="22"
+              x2="88.25"
+              y2="43"
+              stroke="#F59E0B"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <circle cx="88.25" cy="24" r="6" fill="#F59E0B" />
+          </g>
+
+          <!-- Pulse 1 Exit Pair: Solid 3D Amber badges (A + 7) on top col 1 & right row 2 -->
+          <g class="sonde-anim-p1-exit">
+            <!-- Top entry badge A7 -->
+            <rect x="76" y="13" width="24.5" height="24.5" rx="7" fill="#B45309" />
+            <rect x="76" y="10" width="24.5" height="24" rx="7" fill="#F59E0B" stroke="#B45309" stroke-width="1.4" />
+            <text
+              x="88.25"
+              y="21.5"
+              text-anchor="middle"
+              fill="#FFFFFF"
+              font-size="10.5"
+              font-weight="900"
+              font-family="ui-sans-serif, system-ui, sans-serif"
+            >
+              A
+            </text>
+            <rect x="81.25" y="23.5" width="14" height="8.5" rx="4.25" fill="#0F172A" fill-opacity="0.34" />
+            <text
+              x="88.25"
+              y="30.2"
+              text-anchor="middle"
+              fill="#FFFFFF"
+              font-size="7.5"
+              font-weight="800"
+              font-family="ui-monospace, monospace"
+            >
+              7
+            </text>
+
+            <!-- Right exit badge A7 -->
+            <rect x="193.5" y="103.5" width="24.5" height="24.5" rx="7" fill="#B45309" />
+            <rect x="193.5" y="100.5" width="24.5" height="24" rx="7" fill="#F59E0B" stroke="#B45309" stroke-width="1.4" />
+            <text
+              x="205.75"
+              y="112"
+              text-anchor="middle"
+              fill="#FFFFFF"
+              font-size="10.5"
+              font-weight="900"
+              font-family="ui-sans-serif, system-ui, sans-serif"
+            >
+              A
+            </text>
+            <rect x="198.75" y="114" width="14" height="8.5" rx="4.25" fill="#0F172A" fill-opacity="0.34" />
+            <text
+              x="205.75"
+              y="120.7"
+              text-anchor="middle"
+              fill="#FFFFFF"
+              font-size="7.5"
+              font-weight="800"
+              font-family="ui-monospace, monospace"
+            >
+              7
+            </text>
+          </g>
+
+          <!-- Pulse 2 Enter: Left port row 3 shoots coral pulse into vault -->
+          <g class="sonde-anim-p2-enter">
+            <line
+              x1="22"
+              y1="138.25"
+              x2="43"
+              y2="138.25"
+              stroke="#F97316"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <circle cx="24" cy="138.25" r="6" fill="#F97316" />
+          </g>
+
+          <!-- Pulse 2 Absorbed: Solid 3D Slate-700 badge with coral X -->
+          <g class="sonde-anim-p2-absorb">
+            <rect x="9.5" y="129" width="24.5" height="24.5" rx="7" fill="#0F172A" />
+            <rect x="9.5" y="126" width="24.5" height="24" rx="7" fill="#334155" stroke="#0F172A" stroke-width="1.4" />
+            <text
+              x="21.75"
+              y="142.5"
+              text-anchor="middle"
+              fill="#FB7185"
+              font-size="15"
+              font-weight="900"
+              font-family="ui-sans-serif, system-ui, sans-serif"
+            >
+              ×
+            </text>
+          </g>
+        </svg>
+
+        <!-- Live Daily Stats Strip (hydrated without React) -->
+        <div
+          id="splash-stats-row"
+          class="hidden flex-wrap items-center justify-center gap-1.5 text-[11px] font-semibold text-slate-700 tabular-nums"
+        >
+          <span
+            id="splash-meta-pill"
+            class="rounded-full border border-slate-200 bg-slate-100/90 px-2.5 py-0.5"
+          ></span>
+          <span
+            id="splash-streak-pill"
+            class="hidden rounded-full border border-amber-200 bg-amber-50 px-2.5 py-0.5 text-amber-800 font-bold"
+          ></span>
+        </div>
+
+        <p class="text-sm font-bold text-[#0F172A] leading-snug">
+          Find the hidden mirrors. Fewer pings = better.
+        </p>
+
+        <button
+          id="splash-cta"
+          type="button"
+          class="w-full min-h-[46px] rounded-2xl bg-sky-500 hover:bg-sky-400 border-2 border-sky-600 border-b-4 border-b-sky-700 active:translate-y-[2px] active:border-b-2 text-white font-bold text-sm tracking-wide shadow-sm transition-transform cursor-pointer"
+        >
+          Probe Today&apos;s Box
+        </button>
+
+        <p class="text-[11px] font-medium text-slate-500 leading-none">
+          Daily optical deduction · Resets 00:00 UTC
+        </p>
+      </div>
+    </main>
+
+    <script type="module" src="splash.ts"></script>
+  </body>
+</html>
